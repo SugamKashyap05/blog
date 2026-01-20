@@ -1,0 +1,21 @@
+{
+  "name": "generator",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240118.0",
+    "typescript": "^5.3.3",
+    "vitest": "^4.0.17",
+    "wrangler": "^3.26.0"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "@octokit/rest": "^20.0.2"
+  }
+}

@@ -1,0 +1,42 @@
+{
+    "schedule": [
+        {
+            "hour": 8,
+            "category": "Tech",
+            "focus": "News"
+        },
+        {
+            "hour": 14,
+            "category": "Finance",
+            "focus": "Evergreen"
+        },
+        {
+            "hour": 20,
+            "category": "Motivation",
+            "focus": "Quote"
+        }
+    ],
+    "keywords": {
+        "Tech": [
+            "Artificial Intelligence",
+            "Web Development",
+            "Cloud Computing",
+            "Cybersecurity",
+            "Blockchain"
+        ],
+        "Finance": [
+            "Personal Finance",
+            "Investing",
+            "Passive Income",
+            "Cryptocurrency",
+            "Budgeting"
+        ],
+        "Motivation": [
+            "Productivity",
+            "Mindset",
+            "Stoicism",
+            "Leadership",
+            "Wellness"
+        ]
+    }
+}

@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+---
+
+<Layout title="404 - Page Not Found">
+    <Navbar />
+    
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="text-center max-w-md">
+            <h1 class="text-9xl font-extrabold text-slate-200 dark:text-slate-800 tracking-widest">
+                404
+            </h1>
+            <div class="bg-blue-600 px-2 text-sm rounded rotate-12 absolute">
+                Page Not Found
+            </div>
+            
+            <p class="mt-8 text-xl font-bold text-slate-900 dark:text-slate-100">
+                Lost in the Digital Void?
+            </p>
+            <p class="mt-2 text-slate-500">
+                The AI hasn't written this page yet, or it was lost in a glitch.
+            </p>
+            
+            <div class="mt-8 flex gap-4 justify-center">
+                <a href="/" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors">
+                    Return Home
+                </a>
+            </div>
+        </div>
+    </main>
+</Layout>

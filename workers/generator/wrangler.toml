@@ -1,0 +1,15 @@
+name = "infinity-blog-generator"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[triggers]
+crons = ["0 8 * * *", "0 14 * * *", "0 20 * * *"] # 8am, 2pm, 8pm UTC
+
+[[kv_namespaces]]
+binding = "KV"
+id = "53e26451ef3848deb5b1429fdac48cd3"
+preview_id = "ca0dcbfbc4384fe0b285792636f55072"
+
+[vars]
+GITHUB_OWNER = "SugamKashyap05"
+GITHUB_REPO = "blog"

@@ -1,0 +1,121 @@
+# Task: AI Automated Autonomous Blog
+
+- [x] Phase 1: Ideation & Product Definition <!-- id: 0 -->
+    - [x] Define core vision <!-- id: 1 -->
+    - [x] Identify target niches <!-- id: 2 -->
+    - [x] Write user personas (Readers, Admins, SEO engines) <!-- id: 3 -->
+    - [x] Define MVP scope <!-- id: 4 -->
+    - [x] Decide niche strategy (Single vs Multi) <!-- id: 5 -->
+    - [x] Define monetization strategy <!-- id: 6 -->
+    - [x] Specify content frequency rules <!-- id: 7 -->
+    - [x] Define "autonomous" rules <!-- id: 8 -->
+    - [x] Decide success metrics <!-- id: 9 -->
+    - [x] Write product pitch <!-- id: 10 -->
+
+- [x] Phase 2: Architecture & Tech Stack <!-- id: 11 -->
+    - [x] Choose free-first architecture <!-- id: 12 -->
+    - [x] Select frontend stack (Astro vs HTML) <!-- id: 13 -->
+    - [x] Select backend automation stack <!-- id: 14 -->
+    - [x] Decide AI source <!-- id: 15 -->
+    - [x] Choose CMS strategy (Markdown vs JSON) <!-- id: 16 -->
+    - [x] Define hosting stack <!-- id: 17 -->
+    - [x] Design cron-based automation architecture <!-- id: 18 -->
+    - [x] Define SEO pipeline architecture <!-- id: 19 -->
+    - [x] Decide analytics stack <!-- id: 20 -->
+    - [x] Draw system architecture diagram <!-- id: 21 -->
+
+- [x] Phase 3: Database & Data Modeling <!-- id: 22 -->
+    - [x] Design blog post content schema (Frontmatter) <!-- id: 23 -->
+    - [x] Create category & keyword rotation model <!-- id: 24 -->
+    - [x] Define publishing status model <!-- id: 25 -->
+    - [x] Design prompt-history schema (KV) <!-- id: 26 -->
+    - [x] Model internal linking structure <!-- id: 27 -->
+    - [x] Design sitemap index structure <!-- id: 28 -->
+    - [x] Define analytics event schema <!-- id: 29 -->
+    - [x] Plan storage (Git + KV) <!-- id: 30 -->
+    - [x] Create affiliate link schema <!-- id: 31 -->
+    - [x] Write DB migration logic <!-- id: 32 -->
+
+- [x] Phase 4: Backend Logic & API <!-- id: 33 -->
+    - [x] Design content generation script <!-- id: 34 -->
+    - [x] Implement prompt templates <!-- id: 35 -->
+    - [x] design slug & uniqueness check logic <!-- id: 36 -->
+    - [x] Create auto-tagging logic <!-- id: 37 -->
+    - [x] Implement scheduler (cron) <!-- id: 38 -->
+    - [x] Write auto-publish logic (Git API) <!-- id: 39 -->
+    - [x] Create regeneration API endpoint <!-- id: 40 -->
+    - [x] Implement internal-link injection <!-- id: 41 -->
+    - [x] Add auto-summary generation <!-- id: 42 -->
+    - [x] Implement failsafe rollback logic <!-- id: 43 -->
+
+- [x] Phase 5: Frontend & User Interface <!-- id: 44 -->
+    - [x] Design minimal, SEO-first homepage <!-- id: 45 -->
+    - [x] Create reusable blog post template with schema <!-- id: 46 -->
+    - [x] Implement category-based navigation <!-- id: 47 -->
+    - [x] Build pagination system <!-- id: 48 -->
+    - [x] Style using Tailwind CSS <!-- id: 49 -->
+    - [x] Implement dark/light theme <!-- id: 50 -->
+    - [x] Create "Trending Posts" section <!-- id: 51 -->
+    - [x] Build responsive mobile layout <!-- id: 52 -->
+    - [x] Add structured breadcrumbs <!-- id: 53 -->
+    - [x] Create About + Contact pages <!-- id: 54 -->
+
+- [x] Phase 6: User Experience (UX) & Flows <!-- id: 55 -->
+    - [x] Design zero-interaction admin experience <!-- id: 56 -->
+    - [x] Optimize reading experience (typography) <!-- id: 57 -->
+    - [x] Implement lazy loading <!-- id: 58 -->
+    - [x] Create auto-generated Table of Contents <!-- id: 59 -->
+    - [x] Implement reading-time estimation <!-- id: 60 -->
+    - [x] Design error-handling pages (404, 500) <!-- id: 61 -->
+    - [x] Add accessibility features (ARIA, contrast) <!-- id: 62 -->
+    - [x] Optimize CLS, LCP, and FID metrics <!-- id: 63 -->
+    - [x] Implement auto-related-post suggestions <!-- id: 64 -->
+    - [x] Design exit-intent content blocks <!-- id: 65 -->
+
+- [x] Phase 7: Security & Performance <!-- id: 66 -->
+    - [x] Secure API keys (Env Vars) <!-- id: 67 -->
+    - [x] Implement rate limiting <!-- id: 68 -->
+    - [x] Add content sanitization <!-- id: 69 -->
+    - [x] Optimize AI prompt length <!-- id: 70 -->
+    - [x] Implement page caching strategies <!-- id: 71 -->
+    - [x] Add bot protection <!-- id: 72 -->
+    - [x] Optimize build pipeline <!-- id: 73 -->
+    - [x] Add Security Headers (CSP, HSTS) <!-- id: 74 -->
+    - [x] Implement backup strategy <!-- id: 75 -->
+    - [x] Stress-test cron jobs <!-- id: 76 -->
+
+- [x] Phase 8: Testing & QA <!-- id: 77 -->
+    - [x] Write unit tests for content generation <!-- id: 78 -->
+    - [x] Test prompt templates <!-- id: 79 -->
+    - [x] Validate SEO metadata <!-- id: 80 -->
+    - [x] Test sitemap and robots.txt <!-- id: 81 -->
+    - [x] Simulate cron failures and recovery <!-- id: 82 -->
+    - [x] Test Google indexing <!-- id: 83 -->
+    - [x] Validate mobile responsiveness <!-- id: 84 -->
+    - [x] Test build size and performance <!-- id: 85 -->
+    - [x] Run Lighthouse audits automatically <!-- id: 86 -->
+    - [x] Create QA checklist for autonomous stability <!-- id: 87 -->
+
+- [x] Phase 9: DevOps & CI/CD <!-- id: 88 -->
+    - [x] Write GitHub Actions workflow for CI <!-- id: 89 -->
+    - [x] Configure automatic redeployment (CF Pages) <!-- id: 90 -->
+    - [x] Automate content commits (Worker -> Git) <!-- id: 91 -->
+    - [x] Set up environment-based deployment <!-- id: 92 -->
+    - [x] Configure free monitoring (CF Analytics) <!-- id: 93 -->
+    - [x] Implement auto-rebuild on content changes <!-- id: 94 -->
+    - [x] Optimize CI pipeline for free tier <!-- id: 95 -->
+    - [x] Add logging for AI failures <!-- id: 96 -->
+    - [x] Create rollback workflow <!-- id: 97 -->
+    - [x] Document full CI/CD flow <!-- id: 98 -->
+
+- [x] Phase 10: Launch, Marketing & Documentation <!-- id: 99 -->
+    - [x] Write production-grade README.md <!-- id: 100 -->
+    - [x] Create SEO-optimized landing page copy <!-- id: 101 -->
+    - [x] Generate initial seed content <!-- id: 102 -->
+    - [x] Submit sitemap to Google Search Console <!-- id: 103 -->
+    - [x] Configure Analytics & Search Console <!-- id: 104 -->
+    - [x] Create content growth roadmap (30-90 days) <!-- id: 105 -->
+    - [x] Plan niche expansion strategy <!-- id: 106 -->
+    - [x] Write documentation for scaling <!-- id: 107 -->
+    - [x] Define monetization activation checklist <!-- id: 108 -->
+    - [x] Create long-term vision doc ("1 AI -> 100 Blogs") <!-- id: 109 -->
